@@ -333,6 +333,7 @@ The hottest MCP category — giving AI the real ability to browse the web.
 | Server | GitHub | Description |
 |---|---|---|
 | 🔵 **Brave Search MCP** | [brave/brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) | Brave official MCP; web and local search; privacy-first. Has a free tier |
+| 🔵 **Health Vietnam MCP** | [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | Zero-auth Streamable HTTP Remote MCP (`https://healthvietnam.com/mcp`); 8-language medical search, 2-level knowledge graph, and 37 clinical calculators; CC BY 4.0 |
 | 🔵 **Kagi MCP** | [kagisearch/kagimcp](https://github.com/kagisearch/kagimcp) | Kagi Search API; high-quality, ad-free results |
 | 🔵 **Meilisearch MCP** | [meilisearch/meilisearch-mcp](https://github.com/meilisearch/meilisearch-mcp) | Interact with Meilisearch full-text + semantic search engine |
 | 🔵 **Tavily MCP** | Tavily official | Search API designed specifically for AI agents; structured data responses |
