@@ -333,6 +333,7 @@ MCP 的核心价值之一：**服务器配置一次，所有客户端通用**。
 | 服务器 | GitHub | 说明 |
 |---|---|---|
 | 🔵 **Brave Search MCP** | [brave/brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) | Brave 官方 MCP；网页和本地搜索；隐私优先。有免费额度 |
+| 🔵 **Health Vietnam MCP** | [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) | 免鉴权 Streamable HTTP 远程 MCP（`https://healthvietnam.com/mcp`）；支持 8 种语言循证医学检索、2 层知识图谱与 37 项临床计算器；CC BY 4.0 |
 | 🔵 **Kagi MCP** | [kagisearch/kagi-mcp](https://github.com/kagisearch/kagimcp) | Kagi 搜索 API；高质量、无广告结果 |
 | 🔵 **Meilisearch MCP** | [meilisearch/meilisearch-mcp](https://github.com/meilisearch/meilisearch-mcp) | 与 Meilisearch 全文搜索+语义搜索引擎交互 |
 | 🔵 **Tavily MCP** | Tavily 官方 | 专为 AI Agent 设计的搜索 API；结构化数据返回 |
