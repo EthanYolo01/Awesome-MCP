@@ -235,6 +235,7 @@ One of MCP's core values: **configure a server once, use it across all clients.*
 | [LibreChat](https://github.com/danny-avila/LibreChat) | Self-hosted (Docker) | Open source multi-model chat client; supports multiple concurrent MCP server connections |
 | [Witsy](https://github.com/nbonamy/witsy) | macOS | Lightweight AI assistant; keyboard shortcut activation; MCP support |
 | [Enconvo](https://enconvo.com) | macOS | 150+ built-in tools + MCP support; workflow automation |
+| [ReMynd](https://remyndai.com) | macOS | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 |
 
 ### Command Line & Automation
 
