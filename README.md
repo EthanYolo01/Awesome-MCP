@@ -367,6 +367,7 @@ The hottest MCP category — giving AI the real ability to browse the web.
 | 🔵 **PayPal MCP** | Official | PayPal official; payment operations, order management |
 | 🔵 **Mercado Pago MCP** | Official | Mercado Pago official; payment integrations for Latin American markets |
 | 🔵 **Adfin MCP** | Official | Unified payment platform: invoices, reconciliation, collections end-to-end |
+| 🔵 **Sofia MCP** | [badjilounes/sofia-mcp](https://github.com/badjilounes/sofia-mcp) | Draft and schedule social posts for business accounts over Streamable HTTP with OAuth |
 | ⭐ **n8n MCP** | [n8n-io/n8n](https://n8n.io) | Create and manage n8n workflows via AI; perfect fusion of automation and AI |
 | 🔵 **Chargebee MCP** | Official | Subscription billing management; SaaS financial operations |
 
