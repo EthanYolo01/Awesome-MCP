@@ -337,6 +337,7 @@ The hottest MCP category — giving AI the real ability to browse the web.
 | 🔵 **Meilisearch MCP** | [meilisearch/meilisearch-mcp](https://github.com/meilisearch/meilisearch-mcp) | Interact with Meilisearch full-text + semantic search engine |
 | 🔵 **Tavily MCP** | Tavily official | Search API designed specifically for AI agents; structured data responses |
 | ⭐ **Perplexity MCP** | Community-built | Deep web research via Perplexity API |
+| 🔵 **Altworthy MCP** | [robertkeus/altworthy-mcp](https://github.com/robertkeus/altworthy-mcp) | Compare alternatives to Big Tech apps with dated sources for ownership, pricing and licensing. Ten lookup tools work without signing in. |
 
 ### 🤖 AI & Machine Learning
 

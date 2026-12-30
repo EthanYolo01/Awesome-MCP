@@ -337,6 +337,7 @@ MCP 的核心价值之一：**服务器配置一次，所有客户端通用**。
 | 🔵 **Meilisearch MCP** | [meilisearch/meilisearch-mcp](https://github.com/meilisearch/meilisearch-mcp) | 与 Meilisearch 全文搜索+语义搜索引擎交互 |
 | 🔵 **Tavily MCP** | Tavily 官方 | 专为 AI Agent 设计的搜索 API；结构化数据返回 |
 | ⭐ **Perplexity MCP** | 社区构建 | 通过 Perplexity API 进行深度网络研究 |
+| 🔵 **Altworthy MCP** | [robertkeus/altworthy-mcp](https://github.com/robertkeus/altworthy-mcp) | 查找大型科技公司旗下应用的替代品，核对所有权、价格和许可信息的来源与日期。远程 HTTP 服务提供十个无需登录的查询工具。 |
 
 ### 🤖 AI 与机器学习
 
