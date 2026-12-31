@@ -357,6 +357,7 @@ The hottest MCP category — giving AI the real ability to browse the web.
 | 🔵 **Keboola MCP** | Official | Build data workflows, integration pipelines, and analytics |
 | 🔵 **Financial Datasets MCP** | Official | Stock market data API designed for AI agents |
 | 🔵 **CoinGecko MCP** | Official | Crypto price and market data across 200+ blockchains and 8M+ tokens |
+| 🔵 **NeoMundi Measurement** | [neomundi-io/neomundi-measurement-mcp](https://github.com/neomundi-io/neomundi-measurement-mcp) | Retrieves behavioral measurements for AI executions via Streamable HTTP and OAuth. |
 
 ### 🏢 Productivity & Workflow
 
