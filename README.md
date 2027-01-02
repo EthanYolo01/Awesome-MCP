@@ -352,6 +352,7 @@ The hottest MCP category — giving AI the real ability to browse the web.
 | Server | GitHub | Description |
 |---|---|---|
 | 🔵 **BigQuery MCP** | Google official (via MCP Toolbox) | Natural language queries against Google BigQuery data warehouse |
+| 🔵 **Coherta MCP** | [Coherta/cursor](https://github.com/Coherta/cursor) | Compare LinkedIn post engagement and review lead lists and campaign status in a Coherta workspace via OAuth |
 | 🔵 **Dash0 MCP** | Official | Query OpenTelemetry resources, investigate production incidents, analyze Metrics/Logs/Traces |
 | 🔵 **Comet Opik MCP** | Official | Natural language queries over LLM logs, traces, prompts and telemetry data |
 | 🔵 **Keboola MCP** | Official | Build data workflows, integration pipelines, and analytics |
